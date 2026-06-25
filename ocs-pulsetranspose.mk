@@ -1,0 +1,21 @@
+######################################
+#
+# PULSETRANSPOSE
+#
+######################################
+OCS_PULSETRANSPOSE_VERSION = 3a7de9ad5d7ae74cf21296ff8949f02457a8af7b
+OCS_PULSETRANSPOSE_SITE = https://github.com/OilCanSteve/ocs-pulsetranspose.git
+OCS_PULSETRANSPOSE_SITE_METHOD = git
+OCS_PULSETRANSPOSE_BUNDLES = ocs-pulsetranspose.lv2
+
+OCS_PULSETRANSPOSE_TARGET_MAKE = $(TARGET_MAKE_ENV) $(TARGET_CONFIGURE_OPTS) $(MAKE) MOD=1 OPTIMIZATIONS="" PREFIX=/usr -C $(@D)/source
+
+define OCS_PULSETRANSPOSE_BUILD_CMDS
+	$(OCS_PULSETRANSPOSE_TARGET_MAKE)
+endef
+
+define OCS_PULSETRANSPOSE_INSTALL_TARGET_CMDS
+	$(OCS_PULSETRANSPOSE_TARGET_MAKE) install DESTDIR=$(TARGET_DIR)
+endef
+
+$(eval $(generic-package))
