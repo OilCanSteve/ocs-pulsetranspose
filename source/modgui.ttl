@@ -1,0 +1,342 @@
+@prefix modgui: <http://moddevices.com/ns/modgui#> .
+@prefix lv2:    <http://lv2plug.in/ns/lv2core#> .
+
+<https://github.com/OilCanSteve/ocs-pulsetranspose>
+    modgui:gui [
+        modgui:resourcesDirectory <modgui> ;
+        modgui:iconTemplate <modgui/icon-oilcan-ocs-pulsetranspose.html> ;
+        modgui:stylesheet <modgui/stylesheet-oilcan-ocs-pulsetranspose.css> ;
+        modgui:screenshot <modgui/screenshot-oilcan-ocs-pulsetranspose.png> ;
+        modgui:thumbnail <modgui/thumbnail-oilcan-ocs-pulsetranspose.png> ;
+        modgui:brand "" ;
+        modgui:label "OilCan ocs-pulse" ;
+        modgui:model "boxy" ;
+        modgui:panel "12-sliders" ;
+        modgui:color "pink" ;
+        modgui:knob "copper" ;
+        modgui:port [
+            lv2:index 0 ;
+            lv2:symbol "DefaultNote" ;
+            lv2:name "DefaultNote" ;
+        ] , [
+            lv2:index 1 ;
+            lv2:symbol "Offset_1" ;
+            lv2:name "Offset 1" ;
+        ] , [
+            lv2:index 2 ;
+            lv2:symbol "Duration_1" ;
+            lv2:name "Duration 1" ;
+        ] , [
+            lv2:index 3 ;
+            lv2:symbol "Offset_2" ;
+            lv2:name "Offset 2" ;
+        ] , [
+            lv2:index 4 ;
+            lv2:symbol "Duration_2" ;
+            lv2:name "Duration 2" ;
+        ] , [
+            lv2:index 5 ;
+            lv2:symbol "Offset_3" ;
+            lv2:name "Offset 3" ;
+        ] , [
+            lv2:index 6 ;
+            lv2:symbol "Duration_3" ;
+            lv2:name "Duration 3" ;
+        ] , [
+            lv2:index 7 ;
+            lv2:symbol "Offset_4" ;
+            lv2:name "Offset 4" ;
+        ] , [
+            lv2:index 8 ;
+            lv2:symbol "Duration_4" ;
+            lv2:name "Duration 4" ;
+        ] , [
+            lv2:index 9 ;
+            lv2:symbol "Offset_5" ;
+            lv2:name "Offset 5" ;
+        ] , [
+            lv2:index 10 ;
+            lv2:symbol "Duration_5" ;
+            lv2:name "Duration 5" ;
+        ] , [
+            lv2:index 11 ;
+            lv2:symbol "Offset_6" ;
+            lv2:name "Offset 6" ;
+        ] , [
+            lv2:index 12 ;
+            lv2:symbol "Duration_6" ;
+            lv2:name "Duration 6" ;
+        ] , [
+            lv2:index 13 ;
+            lv2:symbol "Offset_7" ;
+            lv2:name "Offset 7" ;
+        ] , [
+            lv2:index 14 ;
+            lv2:symbol "Duration_7" ;
+            lv2:name "Duration 7" ;
+        ] , [
+            lv2:index 15 ;
+            lv2:symbol "Offset_8" ;
+            lv2:name "Offset 8" ;
+        ] , [
+            lv2:index 16 ;
+            lv2:symbol "Duration_8" ;
+            lv2:name "Duration 8" ;
+        ] , [
+            lv2:index 17 ;
+            lv2:symbol "Offset_9" ;
+            lv2:name "Offset 9" ;
+        ] , [
+            lv2:index 18 ;
+            lv2:symbol "Duration_9" ;
+            lv2:name "Duration 9" ;
+        ] , [
+            lv2:index 19 ;
+            lv2:symbol "Offset_10" ;
+            lv2:name "Offset 10" ;
+        ] , [
+            lv2:index 20 ;
+            lv2:symbol "Duration_10" ;
+            lv2:name "Duration 10" ;
+        ] , [
+            lv2:index 21 ;
+            lv2:symbol "Offset_11" ;
+            lv2:name "Offset 11" ;
+        ] , [
+            lv2:index 22 ;
+            lv2:symbol "Duration_11" ;
+            lv2:name "Duration 11" ;
+        ] , [
+            lv2:index 23 ;
+            lv2:symbol "Offset_12" ;
+            lv2:name "Offset 12" ;
+        ] , [
+            lv2:index 24 ;
+            lv2:symbol "Duration_12" ;
+            lv2:name "Duration 12" ;
+        ] , [
+            lv2:index 25 ;
+            lv2:symbol "Offset_13" ;
+            lv2:name "Offset 13" ;
+        ] , [
+            lv2:index 26 ;
+            lv2:symbol "Duration_13" ;
+            lv2:name "Duration 13" ;
+        ] , [
+            lv2:index 27 ;
+            lv2:symbol "Offset_14" ;
+            lv2:name "Offset 14" ;
+        ] , [
+            lv2:index 28 ;
+            lv2:symbol "Duration_14" ;
+            lv2:name "Duration 14" ;
+        ] , [
+            lv2:index 29 ;
+            lv2:symbol "Offset_15" ;
+            lv2:name "Offset 15" ;
+        ] , [
+            lv2:index 30 ;
+            lv2:symbol "Duration_15" ;
+            lv2:name "Duration 15" ;
+        ] , [
+            lv2:index 31 ;
+            lv2:symbol "Offset_16" ;
+            lv2:name "Offset 16" ;
+        ] , [
+            lv2:index 32 ;
+            lv2:symbol "Duration_16" ;
+            lv2:name "Duration 16" ;
+        ] , [
+            lv2:index 33 ;
+            lv2:symbol "Offset_17" ;
+            lv2:name "Offset 17" ;
+        ] , [
+            lv2:index 34 ;
+            lv2:symbol "Duration_17" ;
+            lv2:name "Duration 17" ;
+        ] , [
+            lv2:index 35 ;
+            lv2:symbol "Offset_18" ;
+            lv2:name "Offset 18" ;
+        ] , [
+            lv2:index 36 ;
+            lv2:symbol "Duration_18" ;
+            lv2:name "Duration 18" ;
+        ] , [
+            lv2:index 37 ;
+            lv2:symbol "Offset_19" ;
+            lv2:name "Offset 19" ;
+        ] , [
+            lv2:index 38 ;
+            lv2:symbol "Duration_19" ;
+            lv2:name "Duration 19" ;
+        ] , [
+            lv2:index 39 ;
+            lv2:symbol "Offset_20" ;
+            lv2:name "Offset 20" ;
+        ] , [
+            lv2:index 40 ;
+            lv2:symbol "Duration_20" ;
+            lv2:name "Duration 20" ;
+        ] , [
+            lv2:index 41 ;
+            lv2:symbol "Offset_21" ;
+            lv2:name "Offset 21" ;
+        ] , [
+            lv2:index 42 ;
+            lv2:symbol "Duration_21" ;
+            lv2:name "Duration 21" ;
+        ] , [
+            lv2:index 43 ;
+            lv2:symbol "Offset_22" ;
+            lv2:name "Offset 22" ;
+        ] , [
+            lv2:index 44 ;
+            lv2:symbol "Duration_22" ;
+            lv2:name "Duration 22" ;
+        ] , [
+            lv2:index 45 ;
+            lv2:symbol "Offset_23" ;
+            lv2:name "Offset 23" ;
+        ] , [
+            lv2:index 46 ;
+            lv2:symbol "Duration_23" ;
+            lv2:name "Duration 23" ;
+        ] , [
+            lv2:index 47 ;
+            lv2:symbol "Offset_24" ;
+            lv2:name "Offset 24" ;
+        ] , [
+            lv2:index 48 ;
+            lv2:symbol "Duration_24" ;
+            lv2:name "Duration 24" ;
+        ] , [
+            lv2:index 49 ;
+            lv2:symbol "Offset_25" ;
+            lv2:name "Offset 25" ;
+        ] , [
+            lv2:index 50 ;
+            lv2:symbol "Duration_25" ;
+            lv2:name "Duration 25" ;
+        ] , [
+            lv2:index 51 ;
+            lv2:symbol "Offset_26" ;
+            lv2:name "Offset 26" ;
+        ] , [
+            lv2:index 52 ;
+            lv2:symbol "Duration_26" ;
+            lv2:name "Duration 26" ;
+        ] , [
+            lv2:index 53 ;
+            lv2:symbol "Offset_27" ;
+            lv2:name "Offset 27" ;
+        ] , [
+            lv2:index 54 ;
+            lv2:symbol "Duration_27" ;
+            lv2:name "Duration 27" ;
+        ] , [
+            lv2:index 55 ;
+            lv2:symbol "Offset_28" ;
+            lv2:name "Offset 28" ;
+        ] , [
+            lv2:index 56 ;
+            lv2:symbol "Duration_28" ;
+            lv2:name "Duration 28" ;
+        ] , [
+            lv2:index 57 ;
+            lv2:symbol "Offset_29" ;
+            lv2:name "Offset 29" ;
+        ] , [
+            lv2:index 58 ;
+            lv2:symbol "Duration_29" ;
+            lv2:name "Duration 29" ;
+        ] , [
+            lv2:index 59 ;
+            lv2:symbol "Offset_30" ;
+            lv2:name "Offset 30" ;
+        ] , [
+            lv2:index 60 ;
+            lv2:symbol "Duration_30" ;
+            lv2:name "Duration 30" ;
+        ] , [
+            lv2:index 61 ;
+            lv2:symbol "Offset_31" ;
+            lv2:name "Offset 31" ;
+        ] , [
+            lv2:index 62 ;
+            lv2:symbol "Duration_31" ;
+            lv2:name "Duration 31" ;
+        ] , [
+            lv2:index 63 ;
+            lv2:symbol "Offset_32" ;
+            lv2:name "Offset 32" ;
+        ] , [
+            lv2:index 64 ;
+            lv2:symbol "Duration_32" ;
+            lv2:name "Duration 32" ;
+        ] , [
+            lv2:index 65 ;
+            lv2:symbol "Offset_33" ;
+            lv2:name "Offset 33" ;
+        ] , [
+            lv2:index 66 ;
+            lv2:symbol "Duration_33" ;
+            lv2:name "Duration 33" ;
+        ] , [
+            lv2:index 67 ;
+            lv2:symbol "Offset_34" ;
+            lv2:name "Offset 34" ;
+        ] , [
+            lv2:index 68 ;
+            lv2:symbol "Duration_34" ;
+            lv2:name "Duration 34" ;
+        ] , [
+            lv2:index 69 ;
+            lv2:symbol "Offset_35" ;
+            lv2:name "Offset 35" ;
+        ] , [
+            lv2:index 70 ;
+            lv2:symbol "Duration_35" ;
+            lv2:name "Duration 35" ;
+        ] , [
+            lv2:index 71 ;
+            lv2:symbol "Offset_36" ;
+            lv2:name "Offset 36" ;
+        ] , [
+            lv2:index 72 ;
+            lv2:symbol "Duration_36" ;
+            lv2:name "Duration 36" ;
+        ] , [
+            lv2:index 73 ;
+            lv2:symbol "Offset_37" ;
+            lv2:name "Offset 37" ;
+        ] , [
+            lv2:index 74 ;
+            lv2:symbol "Duration_37" ;
+            lv2:name "Duration 37" ;
+        ] , [
+            lv2:index 75 ;
+            lv2:symbol "Offset_38" ;
+            lv2:name "Offset 38" ;
+        ] , [
+            lv2:index 76 ;
+            lv2:symbol "Duration_38" ;
+            lv2:name "Duration 38" ;
+        ] , [
+            lv2:index 77 ;
+            lv2:symbol "Offset_39" ;
+            lv2:name "Offset 39" ;
+        ] , [
+            lv2:index 78 ;
+            lv2:symbol "Duration_39" ;
+            lv2:name "Duration 39" ;
+        ] , [
+            lv2:index 79 ;
+            lv2:symbol "Offset_40" ;
+            lv2:name "Offset 40" ;
+        ] , [
+            lv2:index 80 ;
+            lv2:symbol "Duration_40" ;
+            lv2:name "Duration 40" ;
+        ] ;
+    ] .
