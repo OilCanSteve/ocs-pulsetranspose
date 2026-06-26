@@ -1,18 +1,73 @@
-<div class="mod-pedal mod-pedal-boxy{{{cns}}} mod-twelve-sliders mod-boxy100 mod-{{color}} {{color}}">
+<div class="mod-pedal mod-pedal-boxy{{{cns}}} mod-paired-knobs mod-boxy100 mod-{{color}} {{color}}">
     <div mod-role="drag-handle" class="mod-drag-handle"></div>
     <div class="mod-plugin-brand"><h1>{{brand}}</h1></div>
     <div class="mod-plugin-name"><h1>{{label}}</h1></div>
-    <div class="mod-light on" mod-role="bypass-light"></div>
-    <div class="mod-control-group clearfix">
-        {{#controls}}
-        <div class="mod-slider" mod-role="icon-button" mod-button-type="slider" title="{{comment}}">
-            <span class="mod-slider-title">{{name}}</span>
-            <div class="mod-slider-image" mod-role="input-control-port" mod-port-symbol="{{symbol}}"></div>
+
+    <div class="pt-topbar">
+        <div class="pt-default-wrap">
+            <div class="mod-knob" title="Default note">
+                <div class="mod-knob-image" mod-role="input-control-port" mod-port-symbol="DefaultNote"></div>
+                <span class="mod-knob-title">Default</span>
+            </div>
         </div>
-        {{/controls}}
+        <div class="pt-bypass-wrap">
+            <div class="mod-light on" mod-role="bypass-light"></div>
+            <div class="mod-footswitch" mod-role="bypass"></div>
+        </div>
     </div>
-   <div class="mod-footswitch" mod-role="bypass"></div>
-   <div class="mod-pedal-input">
+
+    <div class="pt-grid">
+        <div class="pt-row">
+            <div class="pt-pair"><div class="mod-knob" title="Offset 1"><div class="mod-knob-image" mod-role="input-control-port" mod-port-symbol="Offset_1"></div><span class="mod-knob-title">Offset 1</span></div><div class="mod-knob" title="Duration 1"><div class="mod-knob-image" mod-role="input-control-port" mod-port-symbol="Duration_1"></div><span class="mod-knob-title">Duration 1</span></div></div>
+            <div class="pt-pair"><div class="mod-knob" title="Offset 2"><div class="mod-knob-image" mod-role="input-control-port" mod-port-symbol="Offset_2"></div><span class="mod-knob-title">Offset 2</span></div><div class="mod-knob" title="Duration 2"><div class="mod-knob-image" mod-role="input-control-port" mod-port-symbol="Duration_2"></div><span class="mod-knob-title">Duration 2</span></div></div>
+            <div class="pt-pair"><div class="mod-knob" title="Offset 3"><div class="mod-knob-image" mod-role="input-control-port" mod-port-symbol="Offset_3"></div><span class="mod-knob-title">Offset 3</span></div><div class="mod-knob" title="Duration 3"><div class="mod-knob-image" mod-role="input-control-port" mod-port-symbol="Duration_3"></div><span class="mod-knob-title">Duration 3</span></div></div>
+            <div class="pt-pair"><div class="mod-knob" title="Offset 4"><div class="mod-knob-image" mod-role="input-control-port" mod-port-symbol="Offset_4"></div><span class="mod-knob-title">Offset 4</span></div><div class="mod-knob" title="Duration 4"><div class="mod-knob-image" mod-role="input-control-port" mod-port-symbol="Duration_4"></div><span class="mod-knob-title">Duration 4</span></div></div>
+            <div class="pt-pair"><div class="mod-knob" title="Offset 5"><div class="mod-knob-image" mod-role="input-control-port" mod-port-symbol="Offset_5"></div><span class="mod-knob-title">Offset 5</span></div><div class="mod-knob" title="Duration 5"><div class="mod-knob-image" mod-role="input-control-port" mod-port-symbol="Duration_5"></div><span class="mod-knob-title">Duration 5</span></div></div>
+            <div class="pt-pair"><div class="mod-knob" title="Offset 6"><div class="mod-knob-image" mod-role="input-control-port" mod-port-symbol="Offset_6"></div><span class="mod-knob-title">Offset 6</span></div><div class="mod-knob" title="Duration 6"><div class="mod-knob-image" mod-role="input-control-port" mod-port-symbol="Duration_6"></div><span class="mod-knob-title">Duration 6</span></div></div>
+            <div class="pt-pair"><div class="mod-knob" title="Offset 7"><div class="mod-knob-image" mod-role="input-control-port" mod-port-symbol="Offset_7"></div><span class="mod-knob-title">Offset 7</span></div><div class="mod-knob" title="Duration 7"><div class="mod-knob-image" mod-role="input-control-port" mod-port-symbol="Duration_7"></div><span class="mod-knob-title">Duration 7</span></div></div>
+            <div class="pt-pair"><div class="mod-knob" title="Offset 8"><div class="mod-knob-image" mod-role="input-control-port" mod-port-symbol="Offset_8"></div><span class="mod-knob-title">Offset 8</span></div><div class="mod-knob" title="Duration 8"><div class="mod-knob-image" mod-role="input-control-port" mod-port-symbol="Duration_8"></div><span class="mod-knob-title">Duration 8</span></div></div>
+            <div class="pt-pair"><div class="mod-knob" title="Offset 9"><div class="mod-knob-image" mod-role="input-control-port" mod-port-symbol="Offset_9"></div><span class="mod-knob-title">Offset 9</span></div><div class="mod-knob" title="Duration 9"><div class="mod-knob-image" mod-role="input-control-port" mod-port-symbol="Duration_9"></div><span class="mod-knob-title">Duration 9</span></div></div>
+            <div class="pt-pair"><div class="mod-knob" title="Offset 10"><div class="mod-knob-image" mod-role="input-control-port" mod-port-symbol="Offset_10"></div><span class="mod-knob-title">Offset 10</span></div><div class="mod-knob" title="Duration 10"><div class="mod-knob-image" mod-role="input-control-port" mod-port-symbol="Duration_10"></div><span class="mod-knob-title">Duration 10</span></div></div>
+        </div>
+        <div class="pt-row">
+            <div class="pt-pair"><div class="mod-knob" title="Offset 11"><div class="mod-knob-image" mod-role="input-control-port" mod-port-symbol="Offset_11"></div><span class="mod-knob-title">Offset 11</span></div><div class="mod-knob" title="Duration 11"><div class="mod-knob-image" mod-role="input-control-port" mod-port-symbol="Duration_11"></div><span class="mod-knob-title">Duration 11</span></div></div>
+            <div class="pt-pair"><div class="mod-knob" title="Offset 12"><div class="mod-knob-image" mod-role="input-control-port" mod-port-symbol="Offset_12"></div><span class="mod-knob-title">Offset 12</span></div><div class="mod-knob" title="Duration 12"><div class="mod-knob-image" mod-role="input-control-port" mod-port-symbol="Duration_12"></div><span class="mod-knob-title">Duration 12</span></div></div>
+            <div class="pt-pair"><div class="mod-knob" title="Offset 13"><div class="mod-knob-image" mod-role="input-control-port" mod-port-symbol="Offset_13"></div><span class="mod-knob-title">Offset 13</span></div><div class="mod-knob" title="Duration 13"><div class="mod-knob-image" mod-role="input-control-port" mod-port-symbol="Duration_13"></div><span class="mod-knob-title">Duration 13</span></div></div>
+            <div class="pt-pair"><div class="mod-knob" title="Offset 14"><div class="mod-knob-image" mod-role="input-control-port" mod-port-symbol="Offset_14"></div><span class="mod-knob-title">Offset 14</span></div><div class="mod-knob" title="Duration 14"><div class="mod-knob-image" mod-role="input-control-port" mod-port-symbol="Duration_14"></div><span class="mod-knob-title">Duration 14</span></div></div>
+            <div class="pt-pair"><div class="mod-knob" title="Offset 15"><div class="mod-knob-image" mod-role="input-control-port" mod-port-symbol="Offset_15"></div><span class="mod-knob-title">Offset 15</span></div><div class="mod-knob" title="Duration 15"><div class="mod-knob-image" mod-role="input-control-port" mod-port-symbol="Duration_15"></div><span class="mod-knob-title">Duration 15</span></div></div>
+            <div class="pt-pair"><div class="mod-knob" title="Offset 16"><div class="mod-knob-image" mod-role="input-control-port" mod-port-symbol="Offset_16"></div><span class="mod-knob-title">Offset 16</span></div><div class="mod-knob" title="Duration 16"><div class="mod-knob-image" mod-role="input-control-port" mod-port-symbol="Duration_16"></div><span class="mod-knob-title">Duration 16</span></div></div>
+            <div class="pt-pair"><div class="mod-knob" title="Offset 17"><div class="mod-knob-image" mod-role="input-control-port" mod-port-symbol="Offset_17"></div><span class="mod-knob-title">Offset 17</span></div><div class="mod-knob" title="Duration 17"><div class="mod-knob-image" mod-role="input-control-port" mod-port-symbol="Duration_17"></div><span class="mod-knob-title">Duration 17</span></div></div>
+            <div class="pt-pair"><div class="mod-knob" title="Offset 18"><div class="mod-knob-image" mod-role="input-control-port" mod-port-symbol="Offset_18"></div><span class="mod-knob-title">Offset 18</span></div><div class="mod-knob" title="Duration 18"><div class="mod-knob-image" mod-role="input-control-port" mod-port-symbol="Duration_18"></div><span class="mod-knob-title">Duration 18</span></div></div>
+            <div class="pt-pair"><div class="mod-knob" title="Offset 19"><div class="mod-knob-image" mod-role="input-control-port" mod-port-symbol="Offset_19"></div><span class="mod-knob-title">Offset 19</span></div><div class="mod-knob" title="Duration 19"><div class="mod-knob-image" mod-role="input-control-port" mod-port-symbol="Duration_19"></div><span class="mod-knob-title">Duration 19</span></div></div>
+            <div class="pt-pair"><div class="mod-knob" title="Offset 20"><div class="mod-knob-image" mod-role="input-control-port" mod-port-symbol="Offset_20"></div><span class="mod-knob-title">Offset 20</span></div><div class="mod-knob" title="Duration 20"><div class="mod-knob-image" mod-role="input-control-port" mod-port-symbol="Duration_20"></div><span class="mod-knob-title">Duration 20</span></div></div>
+        </div>
+        <div class="pt-row">
+            <div class="pt-pair"><div class="mod-knob" title="Offset 21"><div class="mod-knob-image" mod-role="input-control-port" mod-port-symbol="Offset_21"></div><span class="mod-knob-title">Offset 21</span></div><div class="mod-knob" title="Duration 21"><div class="mod-knob-image" mod-role="input-control-port" mod-port-symbol="Duration_21"></div><span class="mod-knob-title">Duration 21</span></div></div>
+            <div class="pt-pair"><div class="mod-knob" title="Offset 22"><div class="mod-knob-image" mod-role="input-control-port" mod-port-symbol="Offset_22"></div><span class="mod-knob-title">Offset 22</span></div><div class="mod-knob" title="Duration 22"><div class="mod-knob-image" mod-role="input-control-port" mod-port-symbol="Duration_22"></div><span class="mod-knob-title">Duration 22</span></div></div>
+            <div class="pt-pair"><div class="mod-knob" title="Offset 23"><div class="mod-knob-image" mod-role="input-control-port" mod-port-symbol="Offset_23"></div><span class="mod-knob-title">Offset 23</span></div><div class="mod-knob" title="Duration 23"><div class="mod-knob-image" mod-role="input-control-port" mod-port-symbol="Duration_23"></div><span class="mod-knob-title">Duration 23</span></div></div>
+            <div class="pt-pair"><div class="mod-knob" title="Offset 24"><div class="mod-knob-image" mod-role="input-control-port" mod-port-symbol="Offset_24"></div><span class="mod-knob-title">Offset 24</span></div><div class="mod-knob" title="Duration 24"><div class="mod-knob-image" mod-role="input-control-port" mod-port-symbol="Duration_24"></div><span class="mod-knob-title">Duration 24</span></div></div>
+            <div class="pt-pair"><div class="mod-knob" title="Offset 25"><div class="mod-knob-image" mod-role="input-control-port" mod-port-symbol="Offset_25"></div><span class="mod-knob-title">Offset 25</span></div><div class="mod-knob" title="Duration 25"><div class="mod-knob-image" mod-role="input-control-port" mod-port-symbol="Duration_25"></div><span class="mod-knob-title">Duration 25</span></div></div>
+            <div class="pt-pair"><div class="mod-knob" title="Offset 26"><div class="mod-knob-image" mod-role="input-control-port" mod-port-symbol="Offset_26"></div><span class="mod-knob-title">Offset 26</span></div><div class="mod-knob" title="Duration 26"><div class="mod-knob-image" mod-role="input-control-port" mod-port-symbol="Duration_26"></div><span class="mod-knob-title">Duration 26</span></div></div>
+            <div class="pt-pair"><div class="mod-knob" title="Offset 27"><div class="mod-knob-image" mod-role="input-control-port" mod-port-symbol="Offset_27"></div><span class="mod-knob-title">Offset 27</span></div><div class="mod-knob" title="Duration 27"><div class="mod-knob-image" mod-role="input-control-port" mod-port-symbol="Duration_27"></div><span class="mod-knob-title">Duration 27</span></div></div>
+            <div class="pt-pair"><div class="mod-knob" title="Offset 28"><div class="mod-knob-image" mod-role="input-control-port" mod-port-symbol="Offset_28"></div><span class="mod-knob-title">Offset 28</span></div><div class="mod-knob" title="Duration 28"><div class="mod-knob-image" mod-role="input-control-port" mod-port-symbol="Duration_28"></div><span class="mod-knob-title">Duration 28</span></div></div>
+            <div class="pt-pair"><div class="mod-knob" title="Offset 29"><div class="mod-knob-image" mod-role="input-control-port" mod-port-symbol="Offset_29"></div><span class="mod-knob-title">Offset 29</span></div><div class="mod-knob" title="Duration 29"><div class="mod-knob-image" mod-role="input-control-port" mod-port-symbol="Duration_29"></div><span class="mod-knob-title">Duration 29</span></div></div>
+            <div class="pt-pair"><div class="mod-knob" title="Offset 30"><div class="mod-knob-image" mod-role="input-control-port" mod-port-symbol="Offset_30"></div><span class="mod-knob-title">Offset 30</span></div><div class="mod-knob" title="Duration 30"><div class="mod-knob-image" mod-role="input-control-port" mod-port-symbol="Duration_30"></div><span class="mod-knob-title">Duration 30</span></div></div>
+        </div>
+        <div class="pt-row">
+            <div class="pt-pair"><div class="mod-knob" title="Offset 31"><div class="mod-knob-image" mod-role="input-control-port" mod-port-symbol="Offset_31"></div><span class="mod-knob-title">Offset 31</span></div><div class="mod-knob" title="Duration 31"><div class="mod-knob-image" mod-role="input-control-port" mod-port-symbol="Duration_31"></div><span class="mod-knob-title">Duration 31</span></div></div>
+            <div class="pt-pair"><div class="mod-knob" title="Offset 32"><div class="mod-knob-image" mod-role="input-control-port" mod-port-symbol="Offset_32"></div><span class="mod-knob-title">Offset 32</span></div><div class="mod-knob" title="Duration 32"><div class="mod-knob-image" mod-role="input-control-port" mod-port-symbol="Duration_32"></div><span class="mod-knob-title">Duration 32</span></div></div>
+            <div class="pt-pair"><div class="mod-knob" title="Offset 33"><div class="mod-knob-image" mod-role="input-control-port" mod-port-symbol="Offset_33"></div><span class="mod-knob-title">Offset 33</span></div><div class="mod-knob" title="Duration 33"><div class="mod-knob-image" mod-role="input-control-port" mod-port-symbol="Duration_33"></div><span class="mod-knob-title">Duration 33</span></div></div>
+            <div class="pt-pair"><div class="mod-knob" title="Offset 34"><div class="mod-knob-image" mod-role="input-control-port" mod-port-symbol="Offset_34"></div><span class="mod-knob-title">Offset 34</span></div><div class="mod-knob" title="Duration 34"><div class="mod-knob-image" mod-role="input-control-port" mod-port-symbol="Duration_34"></div><span class="mod-knob-title">Duration 34</span></div></div>
+            <div class="pt-pair"><div class="mod-knob" title="Offset 35"><div class="mod-knob-image" mod-role="input-control-port" mod-port-symbol="Offset_35"></div><span class="mod-knob-title">Offset 35</span></div><div class="mod-knob" title="Duration 35"><div class="mod-knob-image" mod-role="input-control-port" mod-port-symbol="Duration_35"></div><span class="mod-knob-title">Duration 35</span></div></div>
+            <div class="pt-pair"><div class="mod-knob" title="Offset 36"><div class="mod-knob-image" mod-role="input-control-port" mod-port-symbol="Offset_36"></div><span class="mod-knob-title">Offset 36</span></div><div class="mod-knob" title="Duration 36"><div class="mod-knob-image" mod-role="input-control-port" mod-port-symbol="Duration_36"></div><span class="mod-knob-title">Duration 36</span></div></div>
+            <div class="pt-pair"><div class="mod-knob" title="Offset 37"><div class="mod-knob-image" mod-role="input-control-port" mod-port-symbol="Offset_37"></div><span class="mod-knob-title">Offset 37</span></div><div class="mod-knob" title="Duration 37"><div class="mod-knob-image" mod-role="input-control-port" mod-port-symbol="Duration_37"></div><span class="mod-knob-title">Duration 37</span></div></div>
+            <div class="pt-pair"><div class="mod-knob" title="Offset 38"><div class="mod-knob-image" mod-role="input-control-port" mod-port-symbol="Offset_38"></div><span class="mod-knob-title">Offset 38</span></div><div class="mod-knob" title="Duration 38"><div class="mod-knob-image" mod-role="input-control-port" mod-port-symbol="Duration_38"></div><span class="mod-knob-title">Duration 38</span></div></div>
+            <div class="pt-pair"><div class="mod-knob" title="Offset 39"><div class="mod-knob-image" mod-role="input-control-port" mod-port-symbol="Offset_39"></div><span class="mod-knob-title">Offset 39</span></div><div class="mod-knob" title="Duration 39"><div class="mod-knob-image" mod-role="input-control-port" mod-port-symbol="Duration_39"></div><span class="mod-knob-title">Duration 39</span></div></div>
+            <div class="pt-pair"><div class="mod-knob" title="Offset 40"><div class="mod-knob-image" mod-role="input-control-port" mod-port-symbol="Offset_40"></div><span class="mod-knob-title">Offset 40</span></div><div class="mod-knob" title="Duration 40"><div class="mod-knob-image" mod-role="input-control-port" mod-port-symbol="Duration_40"></div><span class="mod-knob-title">Duration 40</span></div></div>
+        </div>
+    </div>
+
+    <div class="mod-pedal-input">
         {{#effect.ports.audio.input}}
         <div class="mod-input mod-input-disconnected" title="{{name}}" mod-role="input-audio-port" mod-port-symbol="{{symbol}}">
             <div class="mod-pedal-input-image"></div>
@@ -28,8 +83,9 @@
             <div class="mod-pedal-input-image"></div>
         </div>
         {{/effect.ports.cv.input}}
-   </div>
-   <div class="mod-pedal-output">
+    </div>
+
+    <div class="mod-pedal-output">
         {{#effect.ports.audio.output}}
         <div class="mod-output mod-output-disconnected" title="{{name}}" mod-role="output-audio-port" mod-port-symbol="{{symbol}}">
             <div class="mod-pedal-output-image"></div>
@@ -45,5 +101,5 @@
             <div class="mod-pedal-output-image"></div>
         </div>
         {{/effect.ports.cv.output}}
-   </div>
+    </div>
 </div>

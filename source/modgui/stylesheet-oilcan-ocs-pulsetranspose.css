@@ -45,6 +45,11 @@
     top: 66px;
 }
 
+.mod-pedal-boxy{{{cns}}}.mod-boxy-wide .mod-pedal-input,
+.mod-pedal-boxy{{{cns}}}.mod-boxy-wide .mod-pedal-output {
+    display:none;
+}
+
 /* = PLUGIN'S AUTHOR
 ================================================ */
 .mod-pedal-boxy{{{cns}}} .mod-plugin-brand {
@@ -444,6 +449,146 @@
 
 .mod-pedal-boxy{{{cns}}}.mod-twelve-sliders .mod-slider .mod-slider-image {
     margin-left:-5px;
+}
+
+/* FORTY SLIDERS - Flexbox grid layout (4 rows × 10 pairs) */
+
+/* Wide pedal container */
+.mod-pedal-boxy{{{cns}}}.mod-boxy-wide {
+    background-color: #1a1a1a;
+    background-size:900px 700px;
+    width:900px;
+    height:700px;
+    position:absolute;
+}
+
+/* Control group uses flexbox */
+.mod-pedal-boxy{{{cns}}}.mod-forty-sliders .mod-control-group {
+    display:flex;
+    flex-wrap:wrap;
+    gap:0;
+    margin:0 !important;
+    padding:15px;
+    position:absolute;
+    top:110px;
+    left:0;
+    right:0;
+    bottom:80px;
+    align-content:flex-start;
+}
+
+/* DefaultNote slider positioned at top center */
+.mod-pedal-boxy{{{cns}}}.mod-forty-sliders .mod-control-group .mod-slider:nth-child(1) {
+    position:absolute;
+    top:-100px;
+    left:50%;
+    transform:translateX(-50%);
+    width:70px;
+    height:95px;
+}
+
+.mod-pedal-boxy{{{cns}}}.mod-forty-sliders .mod-control-group .mod-slider:nth-child(1) .mod-slider-title {
+    font-size:9px;
+    padding:2px 0 1px;
+    margin-bottom:1px;
+}
+
+.mod-pedal-boxy{{{cns}}}.mod-forty-sliders .mod-control-group .mod-slider:nth-child(1) .mod-slider-image {
+    background-size:auto 65px;
+    height:65px;
+}
+
+/* All other sliders in pairs */
+.mod-pedal-boxy{{{cns}}}.mod-forty-sliders .mod-control-group .mod-slider:nth-child(n+2) {
+    width:calc(10% - 9px);
+    height:115px;
+    margin:2px 2px 0 0;
+    flex-basis:calc(10% - 9px);
+    flex-grow:0;
+    flex-shrink:0;
+}
+
+/* Add horizontal margin between each pair (Offset/Duration) */
+.mod-pedal-boxy{{{cns}}}.mod-forty-sliders .mod-control-group .mod-slider:nth-child(odd):nth-child(n+3) {
+    margin-right:8px;
+}
+
+/* Reset right margin for even children (they end pairs) */
+.mod-pedal-boxy{{{cns}}}.mod-forty-sliders .mod-control-group .mod-slider:nth-child(even):nth-child(n+4) {
+    margin-right:2px;
+}
+
+/* Force new rows every 20 children (10 pairs per row) */
+.mod-pedal-boxy{{{cns}}}.mod-forty-sliders .mod-control-group .mod-slider:nth-child(22n+2) {
+    margin-left:0;
+}
+
+/* Slider content styling */
+.mod-pedal-boxy{{{cns}}}.mod-forty-sliders .mod-control-group .mod-slider {
+    color:black;
+    font-size:8px;
+    overflow:hidden;
+    position:relative;
+    text-align:center;
+}
+
+.mod-pedal-boxy{{{cns}}}.mod-forty-sliders .mod-control-group .mod-slider .mod-slider-title {
+    display:block;
+    font-size:7px;
+    font-weight:bold;
+    line-height:1;
+    margin-bottom:0px;
+    overflow:hidden;
+    padding:2px 0 1px;
+    position:relative;
+}
+
+.mod-pedal-boxy{{{cns}}}.mod-forty-sliders .mod-control-group .mod-slider .mod-slider-image {
+    background-image:url(/resources/pedals/slider.png{{{ns}}});
+    background-repeat:no-repeat;
+    background-size:auto 90px;
+    height:90px;
+    margin:0 auto;
+    width:44px;
+}
+
+.mod-pedal-boxy{{{cns}}}.mod-forty-sliders .mod-control-group .mod-slider .mod-slider-image:hover {
+    cursor:pointer;
+}
+
+/* Position footswitch alongside DefaultNote at top */
+.mod-pedal-boxy{{{cns}}}.mod-forty-sliders .mod-footswitch {
+    position:absolute;
+    top:15px;
+    right:20px;
+    background-image:url(/resources/pedals/footswitch.png{{{ns}}});
+    background-position:bottom center;
+    background-repeat:no-repeat;
+    background-size:auto 100px;
+    width:60px;
+    height:50px;
+    cursor:pointer;
+    z-index:40;
+}
+
+.mod-pedal-boxy{{{cns}}}.mod-forty-sliders .mod-footswitch.on {
+    background-position-y: top !important
+}
+
+/* Adjust brand and label positions */
+.mod-pedal-boxy{{{cns}}}.mod-forty-sliders .mod-plugin-brand {
+    top:10px;
+}
+
+.mod-pedal-boxy{{{cns}}}.mod-forty-sliders .mod-plugin-name {
+    top:650px;
+}
+
+/* Adjust light position */
+.mod-pedal-boxy{{{cns}}}.mod-forty-sliders .mod-light {
+    top:640px;
+    height:15px;
+    display:none;
 }
 
 
@@ -1118,4 +1263,173 @@
     background-image:url(/resources/knobs/boxy/black.png{{{ns}}});
 }.mod-pedal-boxy{{{cns}}} .mod-control-group.mod-green .mod-knob .mod-knob-image {
     background-image:url(/resources/knobs/boxy/green.png{{{ns}}});
+}
+
+/* PULSETRANSPOSE: FIXED ROTARY PAIR LAYOUT */
+.mod-pedal-boxy{{{cns}}}.mod-paired-knobs {
+    width: 720px;
+    height: 820px;
+    background-size: 720px 820px;
+    position: absolute;
+    overflow: hidden;
+}
+
+.mod-pedal-boxy{{{cns}}}.mod-paired-knobs .mod-plugin-brand {
+    top: 10px;
+}
+
+.mod-pedal-boxy{{{cns}}}.mod-paired-knobs .mod-plugin-name {
+    top: 780px;
+}
+
+.mod-pedal-boxy{{{cns}}}.mod-paired-knobs .pt-topbar {
+    position: absolute;
+    top: 60px;
+    left: 24px;
+    right: 88px;
+    height: 90px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    z-index: 35;
+}
+
+.mod-pedal-boxy{{{cns}}}.mod-paired-knobs .pt-default-wrap {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 140px;
+}
+
+.mod-pedal-boxy{{{cns}}}.mod-paired-knobs .pt-default-wrap .mod-knob {
+    width: 88px;
+    height: 88px;
+    position: relative;
+}
+
+.mod-pedal-boxy{{{cns}}}.mod-paired-knobs .pt-bypass-wrap {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.mod-pedal-boxy{{{cns}}}.mod-paired-knobs .mod-light {
+    position: static;
+    width: 28px;
+    height: 28px;
+}
+
+.mod-pedal-boxy{{{cns}}}.mod-paired-knobs .mod-footswitch {
+    position: static !important;
+    margin: 0;
+    width: 56px;
+    height: 56px;
+    background-size: auto 112px;
+}
+
+.mod-pedal-boxy{{{cns}}}.mod-paired-knobs .pt-grid {
+    position: absolute;
+    top: 170px;
+    left: 20px;
+    right: 20px;
+    bottom: 110px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    z-index: 30;
+}
+
+.mod-pedal-boxy{{{cns}}}.mod-paired-knobs .pt-row {
+    display: flex;
+    justify-content: flex-start;
+    align-items: stretch;
+    gap: 4px;
+}
+
+.mod-pedal-boxy{{{cns}}}.mod-paired-knobs .pt-pair {
+    width: 64px;
+    min-width: 64px;
+    height: 128px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 3px;
+    padding: 1px 2px;
+    position: relative;
+    border-radius: 8px;
+    background: rgba(255, 255, 255, 0.20);
+    border: 1px solid rgba(0, 0, 0, 0.18);
+    box-sizing: border-box;
+}
+
+.mod-pedal-boxy{{{cns}}}.mod-paired-knobs .pt-pair .pt-readout {
+    position: absolute;
+    top: 2px;
+    left: 0;
+    right: 0;
+    text-align: center;
+    font-family: "Nexa";
+    font-size: 13px;
+    font-weight: bold;
+    line-height: 1;
+    color: #000;
+    opacity: 1;
+    pointer-events: none;
+}
+
+.mod-pedal-boxy{{{cns}}}.mod-paired-knobs .pt-pair .pt-readout .pt-symbol {
+    font-size: 17px;
+    font-weight: 900;
+    line-height: 1;
+    vertical-align: baseline;
+    display: inline-block;
+    margin-right: 1px;
+}
+
+.mod-pedal-boxy{{{cns}}}.mod-paired-knobs .pt-pair .pt-readout .pt-value {
+    font-size: 13px;
+    font-weight: 700;
+    line-height: 1;
+}
+
+.mod-pedal-boxy{{{cns}}}.mod-paired-knobs .pt-pair .mod-knob,
+.mod-pedal-boxy{{{cns}}}.mod-paired-knobs .pt-default-wrap .mod-knob {
+    width: 52px;
+    height: 52px;
+    position: relative;
+    overflow: hidden;
+}
+
+.mod-pedal-boxy{{{cns}}}.mod-paired-knobs .pt-pair .mod-knob .mod-knob-image,
+.mod-pedal-boxy{{{cns}}}.mod-paired-knobs .pt-default-wrap .mod-knob .mod-knob-image {
+    width: 46px;
+    height: 46px;
+    margin: 0 auto;
+    background-image: url(/resources/knobs/boxy/copper.png{{{ns}}});
+    background-repeat: no-repeat;
+    background-size: auto 46px;
+    background-position: center center;
+}
+
+.mod-pedal-boxy{{{cns}}}.mod-paired-knobs .pt-pair .mod-knob:nth-child(2) .mod-knob-image {
+    filter: brightness(0.78) saturate(0.92);
+}
+
+.mod-pedal-boxy{{{cns}}}.mod-paired-knobs .pt-pair .mod-knob .mod-knob-title,
+.mod-pedal-boxy{{{cns}}}.mod-paired-knobs .pt-default-wrap .mod-knob .mod-knob-title {
+    display: none;
+}
+
+.mod-pedal-boxy{{{cns}}}.mod-paired-knobs .pt-pair .mod-knob .mod-knob-image:hover,
+.mod-pedal-boxy{{{cns}}}.mod-paired-knobs .pt-default-wrap .mod-knob .mod-knob-image:hover {
+    cursor: pointer;
+}
+
+.mod-pedal-boxy{{{cns}}}.mod-paired-knobs .mod-pedal-input {
+    top: 360px;
+}
+
+.mod-pedal-boxy{{{cns}}}.mod-paired-knobs .mod-pedal-output {
+    top: 360px;
 }

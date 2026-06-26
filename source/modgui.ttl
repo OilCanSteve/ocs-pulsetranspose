@@ -6,12 +6,13 @@
         modgui:resourcesDirectory <modgui> ;
         modgui:iconTemplate <modgui/icon-oilcan-ocs-pulsetranspose.html> ;
         modgui:stylesheet <modgui/stylesheet-oilcan-ocs-pulsetranspose.css> ;
+        modgui:javascript <modgui/pulsetranspose.js> ;
         modgui:screenshot <modgui/screenshot-oilcan-ocs-pulsetranspose.png> ;
         modgui:thumbnail <modgui/thumbnail-oilcan-ocs-pulsetranspose.png> ;
         modgui:brand "" ;
         modgui:label "OilCan ocs-pulse" ;
         modgui:model "boxy" ;
-        modgui:panel "12-sliders" ;
+        modgui:panel "eight-knobs" ;
         modgui:color "pink" ;
         modgui:knob "copper" ;
         modgui:port [
